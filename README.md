@@ -1,5 +1,7 @@
 # Hasan Raza Kazmi
 
+> Historical portfolio repository. The current canonical profile is [AuroraGrid](https://github.com/AuroraGrid), and KAHRELUM’s current commercial site is [kahrelum.com](https://kahrelum.com). Business inquiries: hasan@kahrelum.com.
+
 **AI Product Builder & Strategic Intelligence Analyst**
 
 I build systems that help people and organizations make better decisions when the information is messy, incomplete, or contested.
@@ -39,7 +41,7 @@ The main portfolio site that shows the full set of research products and decisio
 ### AI Red-Team Dashboard
 A practical toolkit for testing AI systems safely and thoroughly (authorized evaluation only).
 
-- [Live demo](https://ai-red-team-dashboard-hasan-kazmi-s-projects.vercel.app/)
+- [Live demo](https://ai-red-team-dashboard.vercel.app/)
 - [Source code](https://github.com/AuroraGrid/ai-red-team-dashboard)
 
 ---
