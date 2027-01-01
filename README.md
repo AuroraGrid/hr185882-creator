@@ -35,7 +35,7 @@ A live monitoring system that brings together news, events, infrastructure signa
 ### Research & Decision Systems
 The main portfolio site that shows the full set of research products and decision tools I have built.
 
-- [Live site](https://hasan-research-systems.vercel.app/)
+- [Historical deployment (not the current commercial site)](https://hasan-research-systems.vercel.app/)
 - [Source code](https://github.com/AuroraGrid/research-decision-systems)
 
 ### AI Red-Team Dashboard
@@ -67,7 +67,8 @@ A practical toolkit for testing AI systems safely and thoroughly (authorized eva
 
 ## Contact
 
-- Email: Grindwireproject@gmail.com
-- Portfolio: https://hasan-research-systems.vercel.app/
+- Current business email: hasan@kahrelum.com
+- Current public site: https://kahrelum.com
+- Current founder profile: https://kahrelum.com/hasan
 - Location: Pakistan · Fully remote
 - Open to remote contract and full-time roles in AI evaluation, research systems, intelligence analysis, and decision-support product work
