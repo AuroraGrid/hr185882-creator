@@ -1,6 +1,6 @@
 # Portfolio Index
 
-This index separates deployed products, analytical systems, research publications, and works in progress.
+This is a historical portfolio index describing the recorded projects and their status at the time of compilation. Deployment links below are historical references, not current availability or product-release attestations. For current commercial positioning and contact, see [KAHRELUM](https://kahrelum.com), [the founder profile](https://kahrelum.com/hasan), and [AuroraGrid](https://github.com/AuroraGrid).
 
 ## Deployed flagship products
 
@@ -23,7 +23,7 @@ This index separates deployed products, analytical systems, research publication
 ### The U.S.–Israel Policy Network
 
 - Live product: https://youname-it.vercel.app/
-- Repository: https://github.com/hr185882-creator/US-Israel-Policy-Network
+- Repository: https://github.com/AuroraGrid/us-israel-policy-network
 - Category: geopolitical and public-policy research
 - Purpose: examine documented institutional relationships, financing, security assistance, diplomacy, lobbying, and policy friction without converting evidence of influence into unsupported claims of unified control
 - Demonstrated capabilities: institutional analysis, contested-claim handling, source registers, evidence labels, and responsible research on sensitive subjects
@@ -32,7 +32,7 @@ This index separates deployed products, analytical systems, research publication
 ### Research & Decision Systems
 
 - Live product: https://hasan-research-systems.vercel.app/
-- Repository: https://github.com/hr185882-creator/Research-decision-systems
+- Repository: https://github.com/AuroraGrid/research-decision-systems
 - Category: editorial research portfolio
 - Included work: EU Chat Control Monitor and The Russian JFK Dossier
 - Demonstrated capabilities: research publication, responsive information architecture, source hierarchy, authorship disclosure, and deployment
@@ -41,15 +41,15 @@ This index separates deployed products, analytical systems, research publication
 ### AURORA Learning Platform
 
 - Live product: https://auroralearning.manus.space/
-- Repository: https://github.com/hr185882-creator/aurora-learning-platform
+- Repository: https://github.com/AuroraGrid/aurora-learning-platform
 - Category: interactive analytical education
 - Purpose: teach source evaluation, claim classification, adversarial testing, constraint analysis, forecasting discipline, and revision logic
 - Status: public repository and deployment
 
 ### AURORA GRID OS / GrindWire
 
-- Live product: https://hr185882-creator.github.io/aurora-grid-grindwire-site/
-- Repository: https://github.com/hr185882-creator/aurora-grid-grindwire-site
+- Live product: https://AuroraGrid.github.io/aurora-grid-grindwire-site/
+- Repository: https://github.com/AuroraGrid/aurora-grid-grindwire-site
 - Category: decision-intelligence operating system
 - Purpose: structure evidence verification, adversarial analysis, constraint-first forecasting, risk calibration, and action routing
 - Status: public repository and deployment
@@ -58,13 +58,13 @@ This index separates deployed products, analytical systems, research publication
 
 ### Inflection Point Research
 
-- Repository: https://github.com/hr185882-creator/inflection-point-research
+- Repository: https://github.com/AuroraGrid/inflection-point-research
 - Function: structural forecasting and turning-point analysis
 - Core question: does a development represent a durable system change or a temporary, local, cyclical, symbolic, or narrative event?
 
 ### AURORA LIVE / Intel Tripwire
 
-- Repository: https://github.com/hr185882-creator/intel-tripwire
+- Repository: https://github.com/AuroraGrid/intel-tripwire
 - Function: signal monitoring, source health, incident rooms, and global operating-picture design
 - Status: staged implementation with implemented, partial, planned, blocked, and unverified capabilities separated explicitly
 
