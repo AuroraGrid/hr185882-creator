@@ -6,7 +6,7 @@ Do not publish exploitable security details, private records, credentials, acces
 
 Report security concerns privately to:
 
-- kazmihasan624@gmail.com
+- hasan@kahrelum.com (KAHRELUM business inbox; use a subject such as `Security report` and provide only redacted, necessary information)
 
 Include:
 
