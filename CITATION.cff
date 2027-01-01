@@ -5,8 +5,8 @@ type: software
 authors:
   - family-names: "Kazmi"
     given-names: "Hasan Raza"
-url: "https://github.com/hr185882-creator"
-repository-code: "https://github.com/hr185882-creator/hr185882-creator"
+url: "https://github.com/AuroraGrid"
+repository-code: "https://github.com/AuroraGrid/hr185882-creator"
 version: "1.0.0"
 date-released: "2026-07-28"
 keywords:
