@@ -50,7 +50,9 @@ Each substantive research product should display an evidence cutoff date and ver
 
 Correction and privacy requests may be sent to:
 
-- Email: kazmihasan624@gmail.com
-- LinkedIn: https://www.linkedin.com/in/hasan-kazmi-a756b4407
+- Email: hasan@kahrelum.com (use a subject such as `Correction or privacy request`)
+- Founder profile: https://www.linkedin.com/in/hasan-raza-kazmi/
+
+Use the private email route for privacy-sensitive requests; do not put personal records or confidential details in public comments.
 
 Requests should identify the specific page, statement, record, or person at issue and provide supporting documentation where possible.
